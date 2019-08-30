@@ -1,5 +1,3 @@
-#  INSTALLING TOFU ON WINDOWS
-
 This is a quick tutorial on how to install and use ToFu on Windows.
 It supposes you are an absolute beginner in coding. If you have some experience you can
 probably skip some steps.
