@@ -24,4 +24,4 @@ module load ToFu/1.4.0-intel-2018a-Python-3.6.4 # Load tofu :)
 echo './load_tofu_modules.sh' >> .bash_profile
 ```
 
-Now you are ready to Get Started
+Now you are ready to [Get Started.](https://github.com/ToFuProject/tofu/wiki/Getting-started)
