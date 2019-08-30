@@ -11,7 +11,7 @@ module refresh
 source /etc/profile.d/modules.sh # make sure you have the module environment
 module purge # unload any previously loaded modules
 module load IMAS/3.24.0-4.1.5 # for IMAS data base
-module IPython/6.3.1-intel-2018a-Python-3.6.4 # for iPython
+module load IPython/6.3.1-intel-2018a-Python-3.6.4 # for iPython
 module load PySide2/5.12.0-intel-2018a-Python-3.6.4 
 module load ToFu/1.4.0-intel-2018a-Python-3.6.4 # Load tofu :)
 ```
