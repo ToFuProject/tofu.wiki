@@ -2,7 +2,9 @@ Welcome to the **tofu** wiki!
 
 Here is a small list of useful tutorials:
 
-* [Installing tofu on Windows](https://github.com/ToFuProject/tofu/blob/devel/doc/Windows_README.rst)
+* [Installing tofu on Windows](https://github.com/ToFuProject/tofu/wiki/Installing-tofu-on-windows)
+* [Guidebook for ITER users](https://github.com/ToFuProject/tofu/wiki/Using-tofu-on-IMAS-server)
+* [Getting started](https://github.com/ToFuProject/tofu/wiki/Using-tofu-on-IMAS-server)
 
 
 ***
