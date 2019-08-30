@@ -16,4 +16,12 @@ module load PySide2/5.12.0-intel-2018a-Python-3.6.4
 module load ToFu/1.4.0-intel-2018a-Python-3.6.4 # Load tofu :)
 ```
 
+* Convert it as an exectuable, from terminal: ``chmod +x ~/load_tofu_modules.sh``
+* Execute it: ``./load_tofu_modules.sh``
+* If you are going to use *tofu* often, you might want to add the execution of the script to your ``.bash_profile`` (or ``.bashrc`` file):
+
+```
+echo './load_tofu_modules.sh' >> .bash_profile
+```
+
 Now you are ready to Get Started
