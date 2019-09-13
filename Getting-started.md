@@ -4,7 +4,7 @@ We suppose that **tofu** is installed in your machine (or on the server you are 
 
 ```$ ipython```
 
-![starting ipython](https://github.com/ToFuProject/tofu/blob/Issue165_READMEFigures/README_figures/starting_ipython.PNG)
+![starting ipython](https://github.com/ToFuProject/tofu/blob/master/README_figures/starting_ipython.PNG)
 
 > Note: you might have warnings showing up (like in the image above), just ignore them
 
@@ -26,7 +26,7 @@ We suppose that **tofu** is installed in your machine (or on the server you are 
 
 you should get
 
-![Configuration B2](https://github.com/ToFuProject/tofu/blob/Issue165_READMEFigures/README_figures/configB2.PNG)
+![Configuration B2](https://github.com/ToFuProject/tofu/blob/master/README_figures/configB2.PNG)
 
 * Now let's create a 1D camera and plot it
 
@@ -46,7 +46,7 @@ cam2d.plot_touch()
 
 You should get the image below
 
-![Cam2d](https://github.com/ToFuProject/tofu/blob/Issue165_READMEFigures/README_figures/cam2d.PNG)
+![Cam2d](https://github.com/ToFuProject/tofu/blob/master/README_figures/cam2d.PNG)
 
 
 ### Now it is up to you
