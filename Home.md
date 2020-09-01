@@ -1,5 +1,7 @@
 Welcome to the **tofu** wiki!
 
+A more complete online documentation is available [here](https://tofuproject.github.io/tofu/index.html).
+
 Here is a small list of useful tutorials:
 
 * [Installing tofu on Windows](https://github.com/ToFuProject/tofu/wiki/Installing-tofu-on-windows)
